@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.venv/
+venv/
+*.whl
+*.zip
+checkpoints/*.pt
+checkpoints/*.pth
+outputs/*.json
+outputs/*.png
+data/raw/
+docs/
